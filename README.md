@@ -1,36 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TipMe
 
-## Getting Started
+A modern tipping platform for creators, built on [Next.js](https://nextjs.org) and powered by Solana. Instantly create your own tip page, share your unique tag, and start receiving tips in seconds—no login, no accounts, just pure support!
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- 🚀 **One-click Tip Page:** Instantly create a personalized tip page with your chosen tag name.
+- ⚡ **Solana Native:** Secure, low-fee tipping using supported tokens (SOL, USDC, USDT).
+- 💸 **No Login Required:** No sign-ups for creators or tippers. Share and receive tips easily.
+- 🎨 **Customizable:** Personalize your creator page with a name, bio, and branding.
+- 🔒 **Wallet Connect:** Secure payments directly to your Solana wallet.
+- 📱 **Responsive:** Fully responsive, mobile-first design.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Quick Start
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies:**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    # or
+    bun install
+    ```
 
-## Learn More
+2. **Configure environment:**
 
-To learn more about Next.js, take a look at the following resources:
+    Copy `.env.example` to `.env` and set your environment variables (such as `DATABASE_URL` for Neon / Postgres).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. **Run the development server:**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+    ```bash
+    npm run dev
+    # or
+    yarn dev
+    # or
+    pnpm dev
+    # or
+    bun dev
+    ```
 
-## Deploy on Vercel
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Creating a Tip Page
+
+1. **Visit `/create`** to generate your tip page.
+2. **Choose a tag name, and enter your Solana wallet address and optional bio.**
+3. **Share your page:** Others can now send you tips at `yourdomain.com/[tag]`.
+
+## Project Structure
+
+- `app/` — Next.js App Route pages (including dynamic routes for tip pages)
+- `components/` — Reusable UI components (including `TipMe` button integration)
+- `actions/` — Server-side data actions (e.g., create a creator, fetch by tag, etc.)
+- `types/` — TypeScript definitions
+- `README.md` — This file
+
+---
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org)
+- [Solana Commerce Kit](https://launch.solana.com/docs/commerce-kit)
+- [Neon Postgres](https://neon.tech)
+- [TypeScript](https://typescriptlang.org)
+- [Tailwind CSS](https://tailwindcss.com)
+
+## Contributing
+
+Pull requests and issues welcome! Please open a discussion if you’d like to contribute or suggest features.
+
+## License
+
+MIT
+
+---
+
+**Deploy on Vercel:**  
+The easiest way to deploy this app is on [Vercel](https://vercel.com/new).
+
+---
+
